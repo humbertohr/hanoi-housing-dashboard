@@ -101,6 +101,7 @@ text
                                                               │   Browser   │
                                                               │  :3838 port │
                                                               └─────────────┘
+```
 ## 📸 Screenshots
 
 ### Interactive Map
