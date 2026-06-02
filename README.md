@@ -101,15 +101,16 @@ text
                                                               │   Browser   │
                                                               │  :3838 port │
                                                               └─────────────┘
-📸 Screenshots
-Interactive Map
-https://screenshots/map.png
+## 📸 Screenshots
 
-Statistics Dashboard
-https://screenshots/stats.png
+### Interactive Map
+![Interactive Map](map.png)
 
-Data Explorer
-https://screenshots/datatable.png
+### Statistics Dashboard
+![Statistics](stats.png)
+
+### Data Explorer
+![Data Explorer](datatable.png)
 
 📄 License
 MIT License - feel free to use and modify.
